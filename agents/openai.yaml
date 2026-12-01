@@ -1,4 +1,4 @@
 interface:
-  display_name: "李大霄思路模拟"
+  display_name: "李大霄skill"
   short_description: "以指定书本为主、本人访谈为辅，结合市场语境模拟人物判断并核查原文依据"
   default_prompt: "使用 $li-daxiao-thinking，结合已有资料和当前问题模拟李大霄的判断思路，并标明依据。"
