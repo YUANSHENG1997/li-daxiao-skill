@@ -1,0 +1,19 @@
+{
+  "skill": "li-daxiao-thinking",
+  "version": "0.1",
+  "revision": 3,
+  "prepared_at": "2026-12-01T23:23:43.946166+08:00",
+  "intended_repository": "YUANSHENG1997/li-daxiao-thinking",
+  "intended_visibility": "private",
+  "visibility_note": "默认私有；尚未创建仓库或上传，实际发布以用户选择及远端状态为准。",
+  "original_qualification_id": "PERSONA_SKILL_V01_20261201",
+  "core_behavior_unchanged": true,
+  "packaging_changes": [
+    "移除provenance中的本机绝对路径",
+    "添加README、gitignore与发布信息"
+  ],
+  "local_training_performed_for_upload": false,
+  "book_pages": 90,
+  "indexed_sections": 106,
+  "interview_semantic_summaries": 39
+}
