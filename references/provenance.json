@@ -20,8 +20,8 @@
   "source_database_modified": false,
   "book_priority": true,
   "interviews_are_semantic_summaries": true,
-  "scope": "私人项目标准底本正文快照；未声称核验出版真实性、全部OCR、图表或所有历史事实。",
+  "scope": "本项目指定标准底本的正文快照；未声称核验出版真实性、全部OCR、图表或所有历史事实。",
   "training_performed_by_skill_build": false,
   "portability": "正常使用只需目录内相对资源，不依赖source local_path；图表或可疑OCR需原PDF。",
-  "packaging_note": "GitHub备份包移除本机绝对路径；来源正文、人物规则和检索脚本保持原样。"
+  "packaging_note": "GitHub发布包移除本机绝对路径；来源正文、人物规则和检索脚本保留。"
 }
