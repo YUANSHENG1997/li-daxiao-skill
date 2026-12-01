@@ -1,0 +1,1700 @@
+{
+  "source_id": "BOOK01",
+  "body_pdf_pages": [
+    7,
+    96
+  ],
+  "attribution": "助手逐章归纳，非原话；页码路由须回正文核对",
+  "sections": [
+    {
+      "chapter": 1,
+      "analysis_not_verbatim": true,
+      "section": "1.1",
+      "title": "投资品种的选择与风险偏好",
+      "pdf_pages": [
+        7
+      ],
+      "printed_pages": [
+        1
+      ],
+      "claim": "先判断人和风险能否匹配，再选择投资品种；对普通人特别反对使用杠杆。",
+      "reasoning": "不同人的经历、性格和承受能力不同，因此不存在人人适用的品种。杠杆会放大需要承受和管理的波动，不能只看收益想象。",
+      "conditions_and_limits": "表中的高收益分类是书中概括，不代表实际收益保证，也不把当年的品种风险排序无条件用于所有时期。",
+      "unresolved": "没有提供风险承受力的量表或资金比例公式。",
+      "attribution": "作者主张；以下为分析归纳"
+    },
+    {
+      "chapter": 1,
+      "analysis_not_verbatim": true,
+      "section": "1.2",
+      "title": "做投资决策首先要“不差钱”",
+      "pdf_pages": [
+        7,
+        8
+      ],
+      "printed_pages": [
+        1,
+        2
+      ],
+      "claim": "1.2.1先明确目标、可承受损失、投入规模和后备资金；1.2.2要求执行跟踪、应急准备和随情况调整。",
+      "reasoning": "生活资金与股市资金分开，加上后续资金与时间余地，影响人在波动中的心态和可选策略。风险态度与自我控制能力又影响能否长期持有。这是一条资源条件影响行为的论述，不能只缩成“有钱才投资”。",
+      "conditions_and_limits": "不差钱是资金用途、储备、期限与承受力的组合条件，不是富人身份。资金充足也没有被写成可以无限冒险的许可。",
+      "unresolved": "执行环节有明确原则，但未说明多久复查、怎样识别偏离预期或何时必须调整。",
+      "attribution": "作者主张；以下为分析归纳"
+    },
+    {
+      "chapter": 1,
+      "analysis_not_verbatim": true,
+      "section": "1.3",
+      "title": "要投资不要投机",
+      "pdf_pages": [
+        9
+      ],
+      "printed_pages": [
+        3
+      ],
+      "claim": "区分投资与投机两条路径：二者分别要求相应环境和能力；最终建议普通人倾向投资、远离投机。",
+      "reasoning": "用长期持有企业的故事，以及危机中好公司价格很低的例子，说明投资依靠条件和耐心；看见下跌不自动等于看见风险，须结合企业和价格。",
+      "conditions_and_limits": "文本承认有技巧者可选择投机，不能概括成“所有短线交易都不可能成功”。故事是作者的说明材料，不能视为统计证明。",
+      "unresolved": "好公司、便宜与投资水平如何判定，本节没有给出完整标准。",
+      "attribution": "作者主张；以下为分析归纳"
+    },
+    {
+      "chapter": 1,
+      "analysis_not_verbatim": true,
+      "section": "1.4",
+      "title": "“坐轿子”还是“抬轿子”",
+      "pdf_pages": [
+        9,
+        10
+      ],
+      "printed_pages": [
+        3,
+        4
+      ],
+      "claim": "先承认策略需要匹配性格和核心能力，随后明确建议多坐轿、少抬轿。",
+      "reasoning": "财务分析能力与快速交易辨识能力对应不同策略；以两位高手为例说明成功路径不同。危机则考验经验和应变，不能只靠理论名称选择策略。",
+      "conditions_and_limits": "同节同时有“没有个人偏爱”和偏向坐轿的建议，应保留这种表达张力。可以归纳为尊重能力差异且对一般读者偏向持有，但不能声称作者已经形式化地解决二者关系。",
+      "unresolved": "案例收益缺少可复核交易记录；没有可普遍使用的短线技巧认证方法。",
+      "attribution": "作者主张；以下为分析归纳"
+    },
+    {
+      "chapter": 1,
+      "analysis_not_verbatim": true,
+      "section": "1.5",
+      "title": "财富是如何转移的？",
+      "pdf_pages": [
+        10,
+        11,
+        12
+      ],
+      "printed_pages": [
+        4,
+        5,
+        6
+      ],
+      "claim": "对交易博弈讨论资金、经验、技巧和耐心的差异；对投资强调上市公司创造财富、投资人与企业共同成长。并把资本配置与社会贡献、国家利益联系起来。",
+      "reasoning": "短期相互交易中有竞争优势与财富转移；企业经营又能带来新增价值。作者因此更偏向参与创造财富的公司，并认为减少纯粹博弈有助人们做好本职工作、提高社会效率。",
+      "conditions_and_limits": "书中承认老股民也可能错过行情、坐庄者也会失败，因此这些路径不是绝对规律。不能把整个股市简化为零和，也不能把不分红与毁灭价值自动划等号当成已验证定律。",
+      "unresolved": "本章尚未给出创造财富与毁灭财富的完整识别方法；国家利益与公司利润发生冲突时也未解释如何取舍。",
+      "attribution": "作者主张；以下为分析归纳"
+    },
+    {
+      "chapter": 1,
+      "analysis_not_verbatim": true,
+      "section": "1.6",
+      "title": "交易的最高境界：少交易",
+      "pdf_pages": [
+        12
+      ],
+      "printed_pages": [
+        6
+      ],
+      "claim": "偏好在投资逻辑得到验证时耐心持有；交易频率还要结合资金规模和自身条件。",
+      "reasoning": "用播种成长的比喻说明收益可来自企业与时间；资金规模较大时频繁交易更受限制。作者把减少无谓交易同心态修炼联系起来。",
+      "conditions_and_limits": "不是持有不动的普遍命令。原文保留“根据自己的情况选择”的限定，且须与1.9的高估卖出和认错同时阅读。",
+      "unresolved": "没有最优交易频率或统一持有期限；不能由指数点位变化直接推出任何一只股票的购买数量倍数。",
+      "attribution": "作者主张；以下为分析归纳"
+    },
+    {
+      "chapter": 1,
+      "analysis_not_verbatim": true,
+      "section": "1.7",
+      "title": "市场的博弈：比体力，比智力",
+      "pdf_pages": [
+        13
+      ],
+      "printed_pages": [
+        7
+      ],
+      "claim": "投资竞争取决于长期积累、身体状态、信息处理时间和知识广度。",
+      "reasoning": "用突发政策说明准备和思考时间的价值，再从A股扩展到其他地区和资产市场，说明知识面影响能看见的机会。",
+      "conditions_and_limits": "了解更多市场并不等于应参与所有品种；与1.1的能力和风险匹配相接。正文主张安排生活、锻炼身体，不应改写成鼓励熬夜抢消息。",
+      "unresolved": "知识更多如何转成可靠判断没有形式化说明，仍需其他章节补充观察和估值方法。",
+      "attribution": "作者主张；以下为分析归纳"
+    },
+    {
+      "chapter": 1,
+      "analysis_not_verbatim": true,
+      "section": "1.8",
+      "title": "股市赚钱的概率：你必须考全班前5名",
+      "pdf_pages": [
+        14
+      ],
+      "printed_pages": [
+        8
+      ],
+      "claim": "开户门槛低不等于获利门槛低；要有竞争意识和专业学习，不能把牛市获利误认成自己的能力。",
+      "reasoning": "以班级排名和专业职业训练作类比，指出盈利效应吸引缺少准备的人入市，而调整阶段会暴露能力不足。",
+      "conditions_and_limits": "作者明确说“这是一个比喻”。一赚二平七亏、期货2%和班级名次不能当当前实证胜率，也不是个人收益预测模型。",
+      "unresolved": "没有统计样本、时期和概率计算方法；本节是学习与竞争意识，不是数学概率理论。",
+      "attribution": "作者主张；以下为分析归纳"
+    },
+    {
+      "chapter": 1,
+      "analysis_not_verbatim": true,
+      "section": "1.9",
+      "title": "股票市场的生命周期",
+      "pdf_pages": [
+        15,
+        16
+      ],
+      "printed_pages": [
+        9,
+        10
+      ],
+      "claim": "1.9.1长期持有不等于永不交易；1.9.2强调保住本金、及时认错；1.9.3要求关注企业和产品的生命周期。",
+      "reasoning": "远超价值时可卖出，原判断错误时要留有纠正机会；企业和产品会被替代，过去的优势不能自动延续。作者还认为好公司更可能给投资人改错机会。",
+      "conditions_and_limits": "价格下跌本身不自动证明投资逻辑错误。章节没有把何为错误统一量化，也不能把“好公司给机会”理解为所有好公司都必然解套。",
+      "unresolved": "怎样区分暂时波动与永久恶化、怎样测量远超价值、认错的具体触发标准仍未解决。",
+      "attribution": "作者主张；以下为分析归纳"
+    },
+    {
+      "chapter": 1,
+      "analysis_not_verbatim": true,
+      "section": "1.10",
+      "title": "我心中的巴菲特：价值投资的典范",
+      "pdf_pages": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "printed_pages": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "claim": "通过其对巴菲特的描述，赞赏独立、耐心、低价买入、避免贪婪跟风、持有现金等待机会，以及财富的社会用途。",
+      "reasoning": "1.10.1着重人格与财富观；1.10.2介绍其理解的价值投资；1.10.3通过危机投资和中石油例子，强调价格下跌可能带来价值机会、没有目标可以等待。",
+      "conditions_and_limits": "这是李大霄书中所呈现的巴菲特形象，可以作为作者认同何种品质的证据；巴菲特的履历、持仓、引语和交易不是李大霄本人的经历。行业偏好不能直接转成李大霄永久不投科技。",
+      "unresolved": "历史数字和故事不是本轮外部核验对象。“最低价格”没有事前识别算法；文中2004到2007又称持有5年等时间表述须保留异常标记。",
+      "attribution": "作者对另一位投资者的叙述与评价；嵌套引语不当作李大霄本人原话"
+    },
+    {
+      "chapter": 1,
+      "analysis_not_verbatim": true,
+      "section": "1.11",
+      "title": "“超人”李嘉诚：稳健中求发展",
+      "pdf_pages": [
+        19
+      ],
+      "printed_pages": [
+        13
+      ],
+      "claim": "通过其对李嘉诚的评价，强调稳健、量力而行、经验积累、帮助他人的愿望，以及超越赚钱的成功观。",
+      "reasoning": "过河比喻说明宁可等一等以降低风险；从早期工作观察到长期积累，再谈教育和继承人的培养，扩展了作者认可的成功标准。",
+      "conditions_and_limits": "可以归纳作者赞赏谨慎与积累，不能把李嘉诚的具体建议、原话和个人经历直接变成李大霄的。原文由“口袋有钱”推到“不借钱”，应识别为作者解释。",
+      "unresolved": "等待确认到何种程度才行动，没有给出标准；与危机中主动把握机会之间的阈值亦未说明。",
+      "attribution": "作者评价案例人物；用于研究作者价值取向，不用于混合人物身份"
+    },
+    {
+      "chapter": 2,
+      "analysis_not_verbatim": true,
+      "section": "2.1",
+      "title": "四大风向标",
+      "pdf_pages": [
+        20,
+        21
+      ],
+      "printed_pages": [
+        14,
+        15
+      ],
+      "claim": "观察上市公司增减持、中石油、汇金、社保基金。",
+      "reasoning": "2.1.1把公司行为视为内部人价格态度；2.1.2用中石油说明大型权重股作用；2.1.3看汇金的稳定力量；2.1.4看社保资金的政策理解和区域布局。",
+      "conditions_and_limits": "这些是作者当时选择的信号。社保“没有失手”等为书中判断，未证明永久正确；不能将某一股票固定为所有年代的风向标。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 2,
+      "analysis_not_verbatim": true,
+      "section": "2.2",
+      "title": "把眼光更多地放在其他市场",
+      "pdf_pages": [
+        21,
+        22
+      ],
+      "printed_pages": [
+        15,
+        16
+      ],
+      "claim": "结合港币、澳元及资源、石油和粮食观察市场关联。",
+      "reasoning": "2.2.1借汇率和香港市场观察资金；2.2.2联系资源需求与储备配置；2.2.3讨论美元、油价、粮价与通胀、企业盈利及生活的联系。",
+      "conditions_and_limits": "跨市场联系需具体条件，不能变成恒定反向相关公式；粮食和摄影师故事属于作者伦理表达与说明材料，未作事实核验。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 2,
+      "analysis_not_verbatim": true,
+      "section": "2.3",
+      "title": "关注政策动向",
+      "pdf_pages": [
+        23
+      ],
+      "printed_pages": [
+        17
+      ],
+      "claim": "把重大政策、官方社论和国家利益放入大势判断。",
+      "reasoning": "2.3.1观察危机应对；2.3.2从政策表态理解国内外经济和通胀形势；2.3.3强调站在国家利益角度思考。",
+      "conditions_and_limits": "政策会随形势变化；关注方向不等于每条利好必然兑现，也未解决政策与估值冲突。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 2,
+      "analysis_not_verbatim": true,
+      "section": "2.4",
+      "title": "估值偏高时摘熟苹果",
+      "pdf_pages": [
+        23,
+        24
+      ],
+      "printed_pages": [
+        17,
+        18
+      ],
+      "claim": "低于价值时考虑买，高估时考虑卖，收获也讲时机。",
+      "reasoning": "2.4.1强调价格和内在价值比较；2.4.2以荔枝与苹果的不同收获窗口解释退出节奏。",
+      "conditions_and_limits": "比喻不是估值算法；2000—2001和2007的回顾不能单独证明事前择时能力。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 2,
+      "analysis_not_verbatim": true,
+      "section": "2.5",
+      "title": "重大历史事件要考虑提前量",
+      "pdf_pages": [
+        24
+      ],
+      "printed_pages": [
+        18
+      ],
+      "claim": "重大事件的利好可能提前被交易，不能等事件当天再机械行动。",
+      "reasoning": "奥运会案例用拥挤的退出预期说明提前量；国家荣誉与买卖收益的时间不必一致。",
+      "conditions_and_limits": "文中半年、8—12个月是该语境判断，不是通用参数；调查比例缺乏抽样说明。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 2,
+      "analysis_not_verbatim": true,
+      "section": "2.6",
+      "title": "关注B股市场",
+      "pdf_pages": [
+        25
+      ],
+      "printed_pages": [
+        19
+      ],
+      "claim": "先选公司再选市场，比较同公司不同市场价格与分红价值。",
+      "reasoning": "A/B价差、币种、股息、国际化和投资者结构共同影响机会，耐心资金更能承受等待。",
+      "conditions_and_limits": "价差收敛未给时限；汇率抵消只是可能性；金字塔法则未给出可执行公式。不据此推出今天B股的交易建议。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 3,
+      "analysis_not_verbatim": true,
+      "section": "3.1",
+      "title": "讲与听——3000点需要坚持",
+      "pdf_pages": [
+        26,
+        27
+      ],
+      "printed_pages": [
+        20,
+        21
+      ],
+      "claim": "先审视讲者及听者，再自己判断；在当时3000点语境下强调坚持和更严选择。",
+      "reasoning": "3.1.1研究讲者长期记录及目的；3.1.2反省选择性接受；3.1.3把危机中优质企业成长作为持有理由；3.1.4比较1664与3000点的成本、期限和难度。",
+      "conditions_and_limits": "十年是作者举例的观察尺度，不是资格认证；3000点不是永久价值线。3.1.3对波段者的排斥措辞较强，不应改写成温和中性观点。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 3,
+      "analysis_not_verbatim": true,
+      "section": "3.2",
+      "title": "警惕舆论一边倒",
+      "pdf_pages": [
+        27,
+        28
+      ],
+      "printed_pages": [
+        21,
+        22
+      ],
+      "claim": "群体环境会改变心态，一致乐观或悲观时应加强警惕。",
+      "reasoning": "3.2.1以日常从众解释环境影响；3.2.2用998、1664、6124和中石油说明一致预期可能与拐点相伴。",
+      "conditions_and_limits": "举例不构成拐点统计模型；一致看空不能独立推出已经见底。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 3,
+      "analysis_not_verbatim": true,
+      "section": "3.3",
+      "title": "承受不被认同的孤独",
+      "pdf_pages": [
+        28,
+        29,
+        30
+      ],
+      "printed_pages": [
+        22,
+        23,
+        24
+      ],
+      "claim": "独立判断会受到安全感、归属和交流需求的压力。",
+      "reasoning": "3.3.1讨论群居与从众；3.3.2讨论认同需要，以及夫妻操作互扰、账户决策权。",
+      "conditions_and_limits": "周围十人持仓的说法是经验性示例，不具代表性抽样依据；操作独立不等于家庭生活相互隐瞒。后者需结合4.8而非替作者添加婚姻建议。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 3,
+      "analysis_not_verbatim": true,
+      "section": "3.4",
+      "title": "投资要经得住折腾",
+      "pdf_pages": [
+        30
+      ],
+      "printed_pages": [
+        24
+      ],
+      "claim": "长跌后的微涨、持仓滞涨容易耗尽耐心。",
+      "reasoning": "等待中的挫折与别人的收益诱惑，可能使人临近转机交出筹码。",
+      "conditions_and_limits": "这是心理机制描述；没有证明每只滞涨股都会补涨，也没有定义耐心何时无效。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 3,
+      "analysis_not_verbatim": true,
+      "section": "3.5",
+      "title": "股票市场的墨菲定律",
+      "pdf_pages": [
+        30,
+        31
+      ],
+      "printed_pages": [
+        24,
+        25
+      ],
+      "claim": "投资者容易选择迎合情绪的信息，应学习成功者并积累经验。",
+      "reasoning": "以基金热度和恐惧狂热的反向关系说明错误选择，借墨菲定律作比喻。",
+      "conditions_and_limits": "不是数学或经验验证的必然定律；文中巴菲特引语保持嵌套归属，“听最成功者”有事后筛选风险。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 3,
+      "analysis_not_verbatim": true,
+      "section": "3.6",
+      "title": "追涨杀跌",
+      "pdf_pages": [
+        31
+      ],
+      "printed_pages": [
+        25
+      ],
+      "claim": "不能把眼前涨跌机械外推到未来。",
+      "reasoning": "以落难英雄为喻说明低迷时支持可能带来回报。",
+      "conditions_and_limits": "类比未证明公司必定复苏；原文含“也许”，不得强化为保证。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 3,
+      "analysis_not_verbatim": true,
+      "section": "3.7",
+      "title": "淡泊和勇气",
+      "pdf_pages": [
+        31,
+        32
+      ],
+      "printed_pages": [
+        25,
+        26
+      ],
+      "claim": "获利效应最强时克制，亏损严重时思考是否需要勇气。",
+      "reasoning": "把阶段性逆向行动与钱不是人生全部联系，接受卖出后还有上涨空间。",
+      "conditions_and_limits": "淡泊包含不赚最后一段，并非永不卖；低迷中的勇气还需公司与资金条件。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 3,
+      "analysis_not_verbatim": true,
+      "section": "3.8",
+      "title": "乐观者才能在股市中胜出",
+      "pdf_pages": [
+        32
+      ],
+      "printed_pages": [
+        26
+      ],
+      "claim": "作者认同长远乐观、学习和独立人格，同时反对乱理财。",
+      "reasoning": "分别从世界观、商业机构利益和个人经验解释信息判断与持有心态。",
+      "conditions_and_limits": "长期始终向上、亏损只是暂存等是作者强信念，不作收益保证。其末句又限定应在应该乐观时乐观，不能删掉这种语气差别。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 3,
+      "analysis_not_verbatim": true,
+      "section": "3.9",
+      "title": "坚持是一件非常艰难的事情",
+      "pdf_pages": [
+        32,
+        33
+      ],
+      "printed_pages": [
+        26,
+        27
+      ],
+      "claim": "有投资价值的品种不因大盘下跌就必然退出。",
+      "reasoning": "要求心理和投资准备；区分投资与趋势交易；明确同一决定对不同股票不一定同样适用。",
+      "conditions_and_limits": "原文承认“不一定对”；不能把本节写成全市场统一持有命令。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 3,
+      "analysis_not_verbatim": true,
+      "section": "3.10",
+      "title": "把钱交给对社会有正面作用的公司",
+      "pdf_pages": [
+        33,
+        34
+      ],
+      "printed_pages": [
+        27,
+        28
+      ],
+      "claim": "先回答自己想成为什么样的人、赚谁的钱，再选择能创造社会财富的公司。",
+      "reasoning": "以企业社会贡献判断好坏，投资作为资源配置行为，承接1.5的财富来源。",
+      "conditions_and_limits": "道德判断和财务价值并不等价；“将来一定有成功的发展”是作者主张，推理未证明。作者也说不建议完全照其思维。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 4,
+      "analysis_not_verbatim": true,
+      "section": "4.1",
+      "title": "投资方法与社会效率",
+      "pdf_pages": [
+        35
+      ],
+      "printed_pages": [
+        29
+      ],
+      "claim": "参与优秀企业成长，比反复猜顶博弈更符合作者偏好。",
+      "reasoning": "共同获得经营增值并安心做好本职工作，可能提高社会效率。",
+      "conditions_and_limits": "是个人价值立场和可能机制；与1.5重复不构成独立实证。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 4,
+      "analysis_not_verbatim": true,
+      "section": "4.2",
+      "title": "正确选择和理解股票评论",
+      "pdf_pages": [
+        35,
+        36,
+        37
+      ],
+      "printed_pages": [
+        29,
+        30,
+        31
+      ],
+      "claim": "评价评论要看制度、商业利益、独立性、专业能力与职业伦理。",
+      "reasoning": "七点依次分析交易机制、听众偏好、机构期限、研究经费、个股研究利益、承压能力和选择目的。",
+      "conditions_and_limits": "是作者自己的方法论，符合只研究本人要求；没有使用网上评论区。有关机构行为的普遍概括未独立验证。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 4,
+      "analysis_not_verbatim": true,
+      "section": "4.3",
+      "title": "赌经济还是赌政策",
+      "pdf_pages": [
+        37
+      ],
+      "printed_pages": [
+        31
+      ],
+      "claim": "危机中政策方向由调控转护盘时，可更看重政策力量。",
+      "reasoning": "作者以2008年的储备、财政货币刺激及真金白银护盘解释外部环境变化。",
+      "conditions_and_limits": "有明确危机语境；不是所有时候政策压倒经济，也不是政策必定托住任何价位。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 4,
+      "analysis_not_verbatim": true,
+      "section": "4.4",
+      "title": "关于我——风格和追求",
+      "pdf_pages": [
+        37,
+        38
+      ],
+      "printed_pages": [
+        31,
+        32
+      ],
+      "claim": "自述追求真实、对客户有帮助、观点清晰，接受市场检验。",
+      "reasoning": "把逆主流、长期负责和反对模糊表达联系起来。",
+      "conditions_and_limits": "这是自我描述，可以建人物价值取向，不能据此证明每次实际行为都独立无商业动机。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 4,
+      "analysis_not_verbatim": true,
+      "section": "4.5",
+      "title": "天很冷，但不会永远",
+      "pdf_pages": [
+        38
+      ],
+      "printed_pages": [
+        32
+      ],
+      "claim": "以长期专注和坚持应对行情沉闷。",
+      "reasoning": "借职业和学习的比喻说明成就需要长时间积累。",
+      "conditions_and_limits": "季节比喻不提供某只股票复苏期限；不可替代对企业变化的检验。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 4,
+      "analysis_not_verbatim": true,
+      "section": "4.6",
+      "title": "牛市和熊市的回忆",
+      "pdf_pages": [
+        38,
+        39
+      ],
+      "printed_pages": [
+        32,
+        33
+      ],
+      "claim": "话题热度及日常联系的变化，反映投资情绪循环。",
+      "reasoning": "4.6.1聚会话题、4.6.2来电与名片等生活观察，表现牛熊中的社会态度差异。",
+      "conditions_and_limits": "观察素材和3.2同类，不是独立统计；不能将情绪热度直接转换成买卖点。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 4,
+      "analysis_not_verbatim": true,
+      "section": "4.7",
+      "title": "目标及分红讨论",
+      "pdf_pages": [
+        39,
+        40
+      ],
+      "printed_pages": [
+        33,
+        34
+      ],
+      "claim": "行情改变回报期待与参与热度；企业分红应成为投资基础。",
+      "reasoning": "4.7.1—4.7.3观察媒体、报告会及招聘；4.7.4谈从众；4.7.5把分红与股东文化、制度约束和赚企业利润联系。",
+      "conditions_and_limits": "本节含两类议题，不能只按“目标”标题归类。作者允许特别优秀企业不分红，不能提炼成不分红一律坏公司。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 4,
+      "analysis_not_verbatim": true,
+      "section": "4.8",
+      "title": "低迷时家庭支持尤为重要",
+      "pdf_pages": [
+        40,
+        41
+      ],
+      "printed_pages": [
+        34,
+        35
+      ],
+      "claim": "规模要匹配承受能力，逆境中的亲友支持重要，生活比投资重要。",
+      "reasoning": "工薪资金、心理考验与关系支持共同决定是否能度过波动。",
+      "conditions_and_limits": "和3.3可按情感支持与交易决策区分，但分界是分析解释，非作者正式规则。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 4,
+      "analysis_not_verbatim": true,
+      "section": "4.9",
+      "title": "恐惧踏空还是恐惧套牢",
+      "pdf_pages": [
+        41
+      ],
+      "printed_pages": [
+        35
+      ],
+      "claim": "情绪常在顶部害怕踏空、底部害怕套牢，作者在当时倾向防踏空。",
+      "reasoning": "用6124与1664之后的经历对照错误选择，强调买卖目的和筹码。",
+      "conditions_and_limits": "“现在”是历史情境；不可转成长期排斥现金或要求任何人立即入市。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 4,
+      "analysis_not_verbatim": true,
+      "section": "4.10",
+      "title": "一家之言",
+      "pdf_pages": [
+        41,
+        42
+      ],
+      "printed_pages": [
+        35,
+        36
+      ],
+      "claim": "预测有错，目的期限各异，须独立判断并对市场敬畏。",
+      "reasoning": "明确承认自己也有过于乐观的时候，同时继续强调长期投资者承压。",
+      "conditions_and_limits": "承认错误是证据，但没有具体失败案例的系统复盘；不能推导出已具备完整纠错机制。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 4,
+      "analysis_not_verbatim": true,
+      "section": "4.11",
+      "title": "抓大放小",
+      "pdf_pages": [
+        42
+      ],
+      "printed_pages": [
+        36
+      ],
+      "claim": "普通人优先研究低估的优秀龙头，按能力和风格选择。",
+      "reasoning": "先全球最好、再全国领先的选择顺序；结合政策产业方向，强调小公司风险。",
+      "conditions_and_limits": "大小、国企民企风险排序为作者概括，非每家公司定律；文中也关注战略新兴产业，不是永久排斥科技和民企。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 4,
+      "analysis_not_verbatim": true,
+      "section": "4.12",
+      "title": "低迷时不要失去信心",
+      "pdf_pages": [
+        42,
+        43
+      ],
+      "printed_pages": [
+        36,
+        37
+      ],
+      "claim": "经济恢复、稳定政策及三组平衡可支撑市场。",
+      "reasoning": "投资者与融资者、一级与二级、引资与融资平衡，与产业资本和市场机制成熟相联系。",
+      "conditions_and_limits": "股市终将随经济修正为作者判断；原文肯定双向交易机制，需与后文限制做空互相审视。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 4,
+      "analysis_not_verbatim": true,
+      "section": "4.13",
+      "title": "用血汗钱别做股指期货",
+      "pdf_pages": [
+        43
+      ],
+      "printed_pages": [
+        37
+      ],
+      "claim": "普通人不宜轻率参与融资融券和股指期货。",
+      "reasoning": "杠杆相当于管理超出自身财富的规模，对专业能力要求显著提高。",
+      "conditions_and_limits": "区分机制建设与个人适用性；“只有专业者”不是专业人士无风险。该页部分句子衔接不完整，不自行补写。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.1",
+      "title": "2007—2023年股市观点摘录",
+      "pdf_pages": [
+        44
+      ],
+      "printed_pages": [
+        38
+      ],
+      "claim": "汇编引导标题。",
+      "reasoning": "后续5.2—5.15为历史文章。",
+      "conditions_and_limits": "不作为独立主张或独立样本。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.2",
+      "title": "A股长期估值顶部已经形成",
+      "pdf_pages": [
+        44,
+        45,
+        46,
+        47
+      ],
+      "printed_pages": [
+        38,
+        39,
+        40,
+        41
+      ],
+      "claim": "2007-11-19：高估值延续的制度与资金条件减弱。",
+      "reasoning": "5.2.1供应控制和股东结构抬价；5.2.2供给开放、债市及双向机制抑制高估；5.2.3低分红、解禁、利率、境外危机增大压力；拒绝奥运必涨和资产注入能解决全市场高估。",
+      "conditions_and_limits": "不是永远看空；政策可能减少刺激的论证直接限制“政策永远利多”的解释。高估不可持续不等于准确预测下跌时间。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.3",
+      "title": "A股市场稳定的基础",
+      "pdf_pages": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "printed_pages": [
+        41,
+        42,
+        43,
+        44
+      ],
+      "claim": "2009-02-03：低估值与宽松、增持及救市共同提供稳定基础。",
+      "reasoning": "5.3.1比较危机与救助；5.3.2股息和存款比较；5.3.3股东行为与全流通；5.3.4指数基金、社保与汇金；5.3.5低迷时成本及政策条件。",
+      "conditions_and_limits": "与5.2条件改变相呼应；关于危机级别、投资胜率和机构准确性的表述未独立核验，不是概率证明。图5-2、5-3仅见图名于文本，图像本轮未复核。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.4",
+      "title": "A股逐渐步入长期投资起点",
+      "pdf_pages": [
+        50,
+        51
+      ],
+      "printed_pages": [
+        44,
+        45
+      ],
+      "claim": "2012-01：流动性改善、供需缓和和低估值可能形成长期起点。",
+      "reasoning": "5.4.1回顾2011债务、紧缩及扩容；5.4.2用宏观、供需、PE/PB、股息和增持评估2012，并区分蓝筹与中小盘。",
+      "conditions_and_limits": "明确以前景好转、欧债不出现极端情况为前提；2132底部概率不能升级成绝对底线。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.5",
+      "title": "1849点成为重要底部的五大理由",
+      "pdf_pages": [
+        51,
+        52,
+        53,
+        54
+      ],
+      "printed_pages": [
+        45,
+        46,
+        47,
+        48
+      ],
+      "claim": "2013-08-14：稳增长、流动性缓和、入市力量、估值及政策支持底部判断。",
+      "reasoning": "五类理由兼及盈利预期、IPO与引资；对比历史估值和全流通程度。",
+      "conditions_and_limits": "文章使用8月信息，不能把所有依据回填到6月25日；T+0等是当时研究或预期，非已实施事实。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.6",
+      "title": "支撑地球顶的逻辑",
+      "pdf_pages": [
+        54,
+        55
+      ],
+      "printed_pages": [
+        48,
+        49
+      ],
+      "claim": "2015-06-15：高估、供给增加、双向工具、减持和去杠杆支持风险判断。",
+      "reasoning": "5.6.1五条机制；5.6.2区分低位蓝筹与高估五类，反对实体越差股市越涨的简单推断。",
+      "conditions_and_limits": "文中自己列出4572、5147.45、5178.19等逐次标签，不只保留最终点位；股息倒数回本为简化静态说法，非精确回报期。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.7",
+      "title": "婴儿底已经成立五理由",
+      "pdf_pages": [
+        55,
+        56
+      ],
+      "printed_pages": [
+        49,
+        50
+      ],
+      "claim": "2015-10-18：低估、去杠杆、限制做空减持、暂停IPO及救市支持看多。",
+      "reasoning": "回述8月27日判断，又使用9—10月融资余额和国庆后走势。",
+      "conditions_and_limits": "必须把回述日期与现文信息分开，不能整个当成8月27日实时文本。与5.6支持双向纠偏存在政策功能张力。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.8",
+      "title": "2440点有望成历史大底",
+      "pdf_pages": [
+        56
+      ],
+      "printed_pages": [
+        50
+      ],
+      "claim": "2019-01-07：宽松、养老资金、低估股息和产业资金转向支持底部可能。",
+      "reasoning": "政策、估值、长钱、经济潜力组合，而非单靠指数点数。",
+      "conditions_and_limits": "“有望”保留。本文首段降准事件日期与其他地方年份口径另列复核；本轮不补外部日期。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.9",
+      "title": "万亿巨量22天却不涨",
+      "pdf_pages": [
+        56,
+        57
+      ],
+      "printed_pages": [
+        50,
+        51
+      ],
+      "claim": "2021-08-19：巨量未推动上涨可能是筹码转移和泡沫风险。",
+      "reasoning": "用高换手、脱离基本面、全球宽松退出和美股传导解释防守，要求股债现金匹配承受力。",
+      "conditions_and_limits": "成交量在此为风险信号，后文放量也被视为资金支持，说明需情境；“主力悄然转移”是作者推断，非已核实账户行为。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.10",
+      "title": "美股百年第四个历史高位或已出现",
+      "pdf_pages": [
+        57,
+        58,
+        59
+      ],
+      "printed_pages": [
+        51,
+        52,
+        53
+      ],
+      "claim": "2021-10-16：高估与流动性收缩可能导致局部泡沫破裂，转向防御。",
+      "reasoning": "十项：债务、国别表现、疫情与股价、大小盘分化、成长价值分化、股息、情绪、估值、疫情救助退出、利率正常化。",
+      "conditions_and_limits": "十项可能共享宽松与高估原因，不能算十个独立证据。郑罡有贡献；2024文中又载美股创新高，必须保留与百年高位称谓的张力，不据选集计算胜率。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.11",
+      "title": "新股破发与防御",
+      "pdf_pages": [
+        60
+      ],
+      "printed_pages": [
+        54
+      ],
+      "claim": "2021-10-29：新股供应与定价机制改变，打新不败思维需更新。",
+      "reasoning": "把破发、发行溢价、投资融资双方利益及海外风险相连。",
+      "conditions_and_limits": "原文也允许“回归理性”解释破发，不是单一熊市信号；维护投资者不等于所有低价新股值得买。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.12",
+      "title": "珍惜3000点以下",
+      "pdf_pages": [
+        61
+      ],
+      "printed_pages": [
+        55
+      ],
+      "claim": "2022-10-27：同样指数点位的估值已不同，优质资产或更具吸引力。",
+      "reasoning": "经济增长、PE/PB变化、长钱、三组平衡及指数结构支撑重心上移。",
+      "conditions_and_limits": "明确仅限好股票；不能把3000当跨年恒定价值。低位时光短暂是作者预测，不是已验证事实。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.13",
+      "title": "核心资产牛市十大原因",
+      "pdf_pages": [
+        61,
+        62
+      ],
+      "printed_pages": [
+        55,
+        56
+      ],
+      "claim": "2022-12-01：中概、港股到A股的反攻与估值、经济、汇率及长钱有关。",
+      "reasoning": "十条涵盖调整幅度、技术形态、估值和资金宏观条件。",
+      "conditions_and_limits": "同属中国资产的指数并非互相独立；外资金额币种待核。技术性回升不证明长期底部已验证。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.14",
+      "title": "核心资产重心上移",
+      "pdf_pages": [
+        62,
+        63
+      ],
+      "printed_pages": [
+        56,
+        57
+      ],
+      "claim": "2023-07-11：稳民营平台房地产、投资端改革、汇率与低估值提供支持。",
+      "reasoning": "以现实政策和资本配置为桥梁，把经济潜力连接到优质资产。",
+      "conditions_and_limits": "彩虹是修辞不作证据；政策通知名称疑有文本残缺；支持民企平台说明4.11不是绝对排除民企科技。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.15",
+      "title": "大蓝筹重心上行的基础",
+      "pdf_pages": [
+        63,
+        64
+      ],
+      "printed_pages": [
+        57,
+        58
+      ],
+      "claim": "2023-08-08：IPO节奏、政策流动性、情绪、低估及长钱构成看多理由。",
+      "reasoning": "从以融资为主转向保护投资者，并用股债差和经济恢复补充。",
+      "conditions_and_limits": "情绪不佳推到筹码已被大资金收走是推测；“美元”资金单位待核。与2021美股高点叙述一起保留，不剪除新高信息。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16",
+      "title": "2024年2—10月股市观点摘录",
+      "pdf_pages": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "printed_pages": [
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "claim": "汇编49篇当期文章，反复强调核心资产、股债差、长钱及散户保护。",
+      "reasoning": "各篇分析另列，不能只用一条总括替代。",
+      "conditions_and_limits": "2—6月密集，之后直接到10月；这不是连续每日记录，不可据标题宣称全年发言齐全。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.17",
+      "title": "后记",
+      "pdf_pages": [
+        96
+      ],
+      "printed_pages": [
+        90
+      ],
+      "claim": "总结余钱、理性、价值投资，低估且具竞争力的蓝筹龙头，以及高估五类的回避。",
+      "reasoning": "把2024政策、长钱、国际化、分红、投融资平衡联结为慢牛期待。",
+      "conditions_and_limits": "高估五类是高估的小、新、差、题材、伪成长，不能删掉高估限定；书中仅供参考，非具体操作依据。1997、17年与2024的表述内部不合，列为待核。",
+      "attribution": "以下为对作者书中论述的分析归纳；非作者逐字原话"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.1",
+      "title": "投资者教育",
+      "pdf_pages": [
+        65
+      ],
+      "date_in_book": "2024-02-01",
+      "claim": "估值与政策稳定信心，同时要求余钱、承受范围和长期准备。",
+      "conditions_and_limits": "原文30—50年是很强的资金期限要求，不替作者悄悄改成3—5年；ETF溢价追涨风险也被强调。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.2",
+      "title": "稳定市场刻不容缓",
+      "pdf_pages": [
+        65,
+        66
+      ],
+      "date_in_book": "2024-02-05",
+      "claim": "十条理由结合节前需求、技术反弹、监管、长钱、回购和经济。",
+      "conditions_and_limits": "稳定市场的政策诉求与反弹预测分开，结尾承认巨大不确定性。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.3",
+      "title": "股债配置纠偏",
+      "pdf_pages": [
+        66,
+        67
+      ],
+      "date_in_book": "2024-02-07",
+      "claim": "债息低、股票估值低，政策介入可能推动股债差收敛。",
+      "conditions_and_limits": "明确余钱是配置上限，能力不足先基金后股票；不是号召所有人买股。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.4",
+      "title": "长远发展的九建议",
+      "pdf_pages": [
+        67,
+        68
+      ],
+      "date_in_book": "2024-02-18",
+      "claim": "保护散户、投融资平衡、一二级平衡、长钱、公司质量、公平评价、公开公正、教育、救助。",
+      "conditions_and_limits": "这些是制度主张；引资和融资大小决定涨跌是作者简化假设，并非已证明恒等式。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.5",
+      "title": "好兆头",
+      "pdf_pages": [
+        68,
+        69
+      ],
+      "date_in_book": "2024-02-19",
+      "claim": "政策组合使流动性风险初步缓解，低迷中布局优质资产。",
+      "conditions_and_limits": "整体稳定不取消结构调整；再次提出30年以上准备。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.6",
+      "title": "最小散户的声音",
+      "pdf_pages": [
+        69
+      ],
+      "date_in_book": "2024-02-20",
+      "claim": "赞成监管听取个人投资者意见，建议扩大代表范围。",
+      "conditions_and_limits": "属于作者对政策程序的评价，不引入评论区观点。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.7",
+      "title": "恶意做空者要小心",
+      "pdf_pages": [
+        69
+      ],
+      "date_in_book": "2024-02-21",
+      "claim": "港股支持、AH溢价和外资转向可能形成助力。",
+      "conditions_and_limits": "仅看好最优质低估资产并要求独立承担风险；巴菲特引语保留嵌套归属。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.8",
+      "title": "罕见七连阳",
+      "pdf_pages": [
+        69,
+        70
+      ],
+      "date_in_book": "2024-02-22",
+      "claim": "反转情绪，强调低买高卖、选择好股和自省。",
+      "conditions_and_limits": "以涨跌成绩反推是否选对有事后归因风险；不能用涨了定义好股再用好股证明会涨。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.9",
+      "title": "九个重要变化",
+      "pdf_pages": [
+        70,
+        71
+      ],
+      "date_in_book": "2024-02-22",
+      "claim": "结构分化、回购、外资、产品出清、去杠杆、ETF、经济及长钱共同改变环境。",
+      "conditions_and_limits": "明说远离杠杆，能力不足可先ETF；各条多共享同一政策周期，须去重。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.10",
+      "title": "以投资者为本",
+      "pdf_pages": [
+        71,
+        72
+      ],
+      "date_in_book": "2024-02-25",
+      "claim": "政策、上市公司执行和投资者配置配合，使资源流向优质企业。",
+      "conditions_and_limits": "跟随有实力资金是建议，不是保证；资金准备入市不等于已买入。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.11",
+      "title": "一二级市场平衡",
+      "pdf_pages": [
+        72
+      ],
+      "date_in_book": "2024-02-26",
+      "claim": "发行放缓与回购增持加速，使市场供求改善。",
+      "conditions_and_limits": "明确IPO永远为零不现实；不能训练成反对所有融资。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.12",
+      "title": "优质资产融冰",
+      "pdf_pages": [
+        73,
+        74
+      ],
+      "date_in_book": "2024-02-26（文末）",
+      "claim": "资产荒、股债差、ETF和增持，加上宏观政策支持，吸引长钱。",
+      "conditions_and_limits": "文中含2月29日数据，晚于署名日期；不得作为2月26日已知信息样本。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.13",
+      "title": "收复3000点",
+      "pdf_pages": [
+        74,
+        75
+      ],
+      "date_in_book": "2024-03-01",
+      "claim": "指数恢复与个股恢复不同，资金和公司回报导致结构分化。",
+      "conditions_and_limits": "明确机构有盈利要求，不是来奉献；限制将救市资金神化的解读。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.14",
+      "title": "火场论",
+      "pdf_pages": [
+        75
+      ],
+      "date_in_book": "2024-03-01",
+      "claim": "反驳小股必成长的幸存者偏差，强调供求开放改变旧交易模式。",
+      "conditions_and_limits": "收录的是李本人的论证，未采集被讨论者或评论区作为人物依据。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.15",
+      "title": "供求逆转",
+      "pdf_pages": [
+        75,
+        76
+      ],
+      "date_in_book": "2024-03-04",
+      "claim": "IPO审核、ETF、外资和回购共同解释二月上涨；好公司须重视回报。",
+      "conditions_and_limits": "救市只能特殊时期使用，稳定后须自己选择；严格审核也不消除选股风险。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.16",
+      "title": "回报投资者",
+      "pdf_pages": [
+        76,
+        77
+      ],
+      "date_in_book": "2024-03-05",
+      "claim": "公司质量和回报意识应结合，建议奖优罚劣、分红回购及员工持股。",
+      "conditions_and_limits": "政策建议与现状分开；承认理想与现实距离。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.17",
+      "title": "内在稳定性",
+      "pdf_pages": [
+        77
+      ],
+      "date_in_book": "2024-03-05",
+      "claim": "政策导向、供求平衡、长期资金及回报共同提供内生稳定。",
+      "conditions_and_limits": "沿用前文资金数字，不能另计独立验证。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.18",
+      "title": "制约铁公鸡",
+      "pdf_pages": [
+        77,
+        78
+      ],
+      "date_in_book": "2024-03-06",
+      "claim": "支持分红监管、多次分红和制度激励，建议税制与除权研究。",
+      "conditions_and_limits": "建议不是已实施规则；与4.7.5允许特殊优秀企业不分红一同保留。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.19",
+      "title": "股债差高位",
+      "pdf_pages": [
+        78
+      ],
+      "date_in_book": "2024-03-11",
+      "claim": "比较优质资产股息与十年国债收益率，认为极端重债轻股可能逆转。",
+      "conditions_and_limits": "给出一种明确比较口径，但未证明其他段落都用此口径；风险承受力仍是前提。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.20",
+      "title": "货基涨停",
+      "pdf_pages": [
+        78,
+        79
+      ],
+      "date_in_book": "2024-03-12",
+      "claim": "基金溢价体现非理性和教育、交易保护不足。",
+      "conditions_and_limits": "个别货基溢价推断债市泡沫有推理跨度；五年回本是静态近似。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.21",
+      "title": "债基限购",
+      "pdf_pages": [
+        79
+      ],
+      "date_in_book": "2024-03-13",
+      "claim": "过热、回购落实、IPO政策和内外资金方向联结。",
+      "conditions_and_limits": "明确真假回购有别；明确整体牛市条件尚不具备；对外资动机的判断未独立核实。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.22",
+      "title": "利好组合拳",
+      "pdf_pages": [
+        80
+      ],
+      "date_in_book": "2024-03-18",
+      "claim": "严控增量公司质量与投资者保护改善市场。",
+      "conditions_and_limits": "明确审核严格不保证每只股票赚钱，不能外包选股责任。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.23",
+      "title": "外资抄底",
+      "pdf_pages": [
+        80,
+        81
+      ],
+      "date_in_book": "2024-03-19",
+      "claim": "估值和经济预期配合发行、回购及A50产品引导资金。",
+      "conditions_and_limits": "外资净流入与抄到最终大底不是同一结论。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.24",
+      "title": "外资空翻多",
+      "pdf_pages": [
+        81
+      ],
+      "date_in_book": "2024-03-21",
+      "claim": "把外资多空变化解释为利益与仓位变化，列举五类后续资金。",
+      "conditions_and_limits": "外资动机及操盘路径是作者解释，不当已证明事实；潜在来源不等于实际流入。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.25",
+      "title": "强势调整",
+      "pdf_pages": [
+        81,
+        82
+      ],
+      "date_in_book": "2024-03-22",
+      "claim": "以此前涨幅、获利兑现和情绪一致解释回撤。",
+      "conditions_and_limits": "明确特殊救市不能长期复制，应回归自然涨跌；当日判断不作普遍跌幅阈值。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.26",
+      "title": "长期资金入市",
+      "pdf_pages": [
+        82
+      ],
+      "date_in_book": "2024-03-25",
+      "claim": "社保投资范围与比例改变有望增加耐心资本。",
+      "conditions_and_limits": "制度允许上限不等于实际仓位；历史收益率不保证以后收益。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.27",
+      "title": "八大利好",
+      "pdf_pages": [
+        82,
+        83
+      ],
+      "date_in_book": "2024-04-08",
+      "claim": "消费、再贷款、地产、国际沟通、利率、外资、全球制造业和IPO支撑节后。",
+      "conditions_and_limits": "并列利好不代表权重相等；第六条文本明显断裂，不能自行补句。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.28",
+      "title": "在美推介A股",
+      "pdf_pages": [
+        83
+      ],
+      "date_in_book": "2024-04-08",
+      "claim": "对外推介可扩展本土市场资金来源和国际吸引力。",
+      "conditions_and_limits": "国际化与维护本土市场并存，不是排斥所有外资。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.29",
+      "title": "新国九条",
+      "pdf_pages": [
+        84
+      ],
+      "date_in_book": "2024-04-12",
+      "claim": "保护投资者、分红、提高上市标准、稳定机制和长钱受到肯定。",
+      "conditions_and_limits": "历史两次类比不能保证本次结果；制度评价与效果预测分开。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.30",
+      "title": "宏观数据与优质资产",
+      "pdf_pages": [
+        85
+      ],
+      "date_in_book": "2024-04-16",
+      "claim": "经济数据支撑局部资产，分化要求按质量定价。",
+      "conditions_and_limits": "涨跌与质量的因果不能循环定义；不把书内政策概括当完整法规。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.31",
+      "title": "先救港股",
+      "pdf_pages": [
+        85,
+        86
+      ],
+      "date_in_book": "2024-04-23",
+      "claim": "政策改善香港流动性并削弱对A股的拖累，结合低估和外资。",
+      "conditions_and_limits": "红利税减免是建议；跨市场传导不是固定的先后必然关系。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.32",
+      "title": "港股鼓舞A股",
+      "pdf_pages": [
+        86
+      ],
+      "date_in_book": "2024-04-26",
+      "claim": "外资、南下资金、政策与股债再平衡共同解释港股上涨。",
+      "conditions_and_limits": "作者关于空多共谋是推测；主要指数上涨仍仅对应部分优质资产。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.33",
+      "title": "突破年线",
+      "pdf_pages": [
+        87
+      ],
+      "date_in_book": "2024-04-29",
+      "claim": "政策资金与外资合力，获利效应有望吸引后续资金。",
+      "conditions_and_limits": "年线是当时走势观察，不是全部价值判断；自我验证口吻不能算独立验证。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.34",
+      "title": "中概股与大国牛",
+      "pdf_pages": [
+        87
+      ],
+      "date_in_book": "2024-05-03",
+      "claim": "中概股到港股再到A股的传导，配合外资转向和新质生产力。",
+      "conditions_and_limits": "保留仅限好股票和退市分化；这支持其选择范围包括部分创新企业。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.35",
+      "title": "节后分化",
+      "pdf_pages": [
+        87,
+        88
+      ],
+      "date_in_book": "2024-05-05",
+      "claim": "经济、外围、汇率和股债错配支持中国资产恢复。",
+      "conditions_and_limits": "2635趋势逆转为回顾判断；不将全年所有市场看法倒填到2月5日。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.36",
+      "title": "五原因创年内新高",
+      "pdf_pages": [
+        88,
+        89
+      ],
+      "date_in_book": "2024-05-06",
+      "claim": "消费、外围、汇率、PMI与技术派转向解释当日上涨。",
+      "conditions_and_limits": "属于事后解释，当日信息不能提前用于预测；外资币种待核。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.37",
+      "title": "耐心资本来了",
+      "pdf_pages": [
+        89
+      ],
+      "date_in_book": "2024-05-07",
+      "claim": "长期资本与优质企业的结合，有望替代短线割韭菜模式。",
+      "conditions_and_limits": "一众好股票不易下跌是强概括，不抹去；耐心资本并非无风险或无利益冲突。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.38",
+      "title": "技术性牛市",
+      "pdf_pages": [
+        89,
+        90
+      ],
+      "date_in_book": "2024-05-08",
+      "claim": "指数从低点上涨20%，结合资金、分红与出清解释分化。",
+      "conditions_and_limits": "技术性牛市是区间表现描述，不证明以后持续上涨。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.39",
+      "title": "重债轻股逆转",
+      "pdf_pages": [
+        90
+      ],
+      "date_in_book": "2024-05-10",
+      "claim": "资金申赎变化、相对估值和股债跷跷板支持再配置。",
+      "conditions_and_limits": "债券同样须控制杠杆久期；北向披露不公平与减弱冲击的两面评价都保留。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.40",
+      "title": "CPI改善",
+      "pdf_pages": [
+        90,
+        91
+      ],
+      "date_in_book": "2024-05-11",
+      "claim": "宏观改善与政策支持港股和A股，低估值仍可能有吸引力。",
+      "conditions_and_limits": "重述5月10日估值与股债差，不新增独立证明。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.41",
+      "title": "高息牛",
+      "pdf_pages": [
+        91,
+        92
+      ],
+      "date_in_book": "2024-05-12",
+      "claim": "资产荒、分红政策和股债资金转换赋予高股息吸引力。",
+      "conditions_and_limits": "股息持续性未展开，不能把股息当固定债息或无风险价差。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.42",
+      "title": "顶住IPO压力",
+      "pdf_pages": [
+        92
+      ],
+      "date_in_book": "2024-05-13",
+      "claim": "利空不跌、港股及高股息表现被视作市场强势。",
+      "conditions_and_limits": "“只能追高”与低吸原则有真实表达张力，不能改成明确追买命令；批评急钱和杠杆仍在。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.43",
+      "title": "A股最真实",
+      "pdf_pages": [
+        92,
+        93
+      ],
+      "date_in_book": "2024-05-15",
+      "claim": "作者用指数构成差异解释为何指数和个股体验不同。",
+      "conditions_and_limits": "上证指数与全体A股、国外成分指数的概括不精确，须另核编制范围；只能提炼注意口径，不能固化字面断言。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.44",
+      "title": "地平线保卫战",
+      "pdf_pages": [
+        93
+      ],
+      "date_in_book": "2024-06-11",
+      "claim": "退市压力和外围调整造成再次靠近3000，长远仍看耐心资本。",
+      "conditions_and_limits": "这与此前上涨后不易跌及低位日益难见的措辞形成校验，不能删去回落记录。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.45",
+      "title": "规范程序化交易",
+      "pdf_pages": [
+        93
+      ],
+      "date_in_book": "2024-06-11",
+      "claim": "认为不规范量化及退市利益链伤害散户，支持监管。",
+      "conditions_and_limits": "不是所有程序化交易都等同违法；书中成交占比未独立核实。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.46",
+      "title": "地平线重新起飞",
+      "pdf_pages": [
+        93,
+        94
+      ],
+      "date_in_book": "2024-06-13",
+      "claim": "外围通胀改善、出清节奏及核心资产估值支持反弹可能。",
+      "conditions_and_limits": "承认美股再创新高，应与5.10的历史高位判断并列保留；反弹时间窗未形成规则。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.47",
+      "title": "保护投资者利益",
+      "pdf_pages": [
+        94
+      ],
+      "date_in_book": "2024-06-20",
+      "claim": "赞成退市不能一退了之，重视诉讼、先行赔付和投保机构。",
+      "conditions_and_limits": "体现支持出清又要求保护的双重目标，补足仅讲涨跌的狭义理解。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.48",
+      "title": "资金流入ETF",
+      "pdf_pages": [
+        94
+      ],
+      "date_in_book": "2024-06-24",
+      "claim": "ETF成交和净流入提示稳定力量，兼看股债差、估值及长钱。",
+      "conditions_and_limits": "原文强调何时出手与力度关键；成交放量不等于净买入，更不直接识别买方。"
+    },
+    {
+      "chapter": 5,
+      "analysis_not_verbatim": true,
+      "section": "5.16.49",
+      "title": "核心资产牛市",
+      "pdf_pages": [
+        95,
+        96
+      ],
+      "date_in_book": "2024-10-16",
+      "claim": "互换便利、再贷款、财政和长钱政策，配合估值与股息解释行情。",
+      "conditions_and_limits": "郑罡有重要贡献；回购融资成本与股息差不是无风险套利，主体为公司及股东，不是授权普通人加杠杆。"
+    }
+  ]
+}
