@@ -1,0 +1,465 @@
+{
+  "batch": "SELF_SOURCE_20261202_01",
+  "updated_on": "2026-12-02",
+  "policy": "书本为主；本人文章和访谈补充。文章设问不当采访，摘要不当引语，重复原则不重复加权。",
+  "review_limit": "单次网页与语义核对，未核原音或独立复审；非用户评分和训练批准。",
+  "sources": [
+    {
+      "id": "N20261202_01",
+      "title": "李大霄：现在持有股票 它将会是带来希望的资产",
+      "url": "https://finance.sina.com.cn/stock/gsdjt/20090210/16575838723.shtml",
+      "published_date": "2009-02-10",
+      "event_date": "2009-02-10",
+      "original_publication_date_reported": null,
+      "publisher_attribution": "新浪财经嘉宾聊天室",
+      "material_type": "interview_transcript",
+      "accessed_on": "2026-12-02",
+      "access_scope": "两页网页均已打开，确认第二页聊天结束；只摘选相关问答，未核听录音。",
+      "novelty_assessment": "补充银行估值讨论后的实际追问，以及承认经济数据疲弱后仍看政策力量的展开。",
+      "overlap_with_existing_themes": [
+        "质量与价格分开",
+        "政策改变危机约束",
+        "按风险承受力区分参与方式"
+      ],
+      "limitations": [
+        "网页含疑似转写错字；不默改为本人逐字稿。",
+        "所有点位、估值、品种偏好属于2009年语境。"
+      ],
+      "aliases": [
+        "https://finance.sina.com.cn/stock/gsdjt/20090210/16575838724.shtml"
+      ],
+      "review_status": "reference_summary_checked_once",
+      "reviewer": "本助手本轮单次网页及语义核对",
+      "audio_verified": false,
+      "independent_review": false,
+      "training_approved": false,
+      "user_score": null,
+      "source_claims_not_fact_checked": true,
+      "expression_fragment": {
+        "text": "融冰之旅也许崎岖，但已经启程。",
+        "locator": "第一页最后一个回答",
+        "origin": "short_exact_excerpt_of_published_text",
+        "audio_verified": false,
+        "note": "网页短句，非本助手新造名言；是否代表稳定风格仍需结合语境。",
+        "text_sha256": "6ccafa4cf5e8d041a7f58b1a49aac5348467703e3dd7809941959702c5d50d0a"
+      },
+      "canonical_work_id": "N20261202_01",
+      "persistence": "included_in_revision_4"
+    },
+    {
+      "id": "N20261202_02",
+      "title": "李大霄：耐心一点 曙光已经出现",
+      "url": "https://epaper.stcn.com/paper/zqsb/html/2012-08/25/content_399262.htm",
+      "published_date": "2012-08-25",
+      "event_date": "2012-08-24",
+      "original_publication_date_reported": null,
+      "publisher_attribution": "证券时报／时报访谈",
+      "material_type": "interview_excerpt",
+      "accessed_on": "2026-12-02",
+      "access_scope": "原报PDF及新浪转载正文已读；原报HTML直接打开失败但搜索可见。原报明确仅为访谈部分截取。",
+      "novelty_assessment": "补充优质公司的四方面表述，以及被问到持续成长、长期持有时主动补上低估条件的真实问答。",
+      "overlap_with_existing_themes": [
+        "优质龙头偏好",
+        "低估条件",
+        "长期资金需求传导"
+      ],
+      "limitations": [
+        "同版另有周良访谈，不得混入李大霄语料。",
+        "网友为节目正式提问者；网页评论区未采用。"
+      ],
+      "aliases": [
+        "https://finance.sina.com.cn/stock/marketresearch/20120825/085912953059.shtml",
+        "https://epaper.stcn.com/paper/zqsb/page/1/2012-08/25/A011/20120825A011_pdf.pdf"
+      ],
+      "review_status": "reference_summary_checked_once",
+      "reviewer": "本助手本轮单次网页及语义核对",
+      "audio_verified": false,
+      "independent_review": false,
+      "training_approved": false,
+      "user_score": null,
+      "source_claims_not_fact_checked": true,
+      "expression_fragment": {
+        "text": "有时过分苛求也是一种贪婪。",
+        "locator": "价值投资是否为蓝筹投机的问题",
+        "origin": "short_exact_excerpt_of_published_text",
+        "audio_verified": false,
+        "note": "网页短句，非本助手新造名言；是否代表稳定风格仍需结合语境。",
+        "text_sha256": "0b302b7e0d09a5c7a67a87ba42d7e6ad39768ac749132ee728f69eec79a1c100"
+      },
+      "canonical_work_id": "N20261202_02",
+      "persistence": "included_in_revision_4"
+    },
+    {
+      "id": "N20261202_03",
+      "title": "李大霄想做一名对他人有益的分析师 称强势股早已起步",
+      "url": "https://finance.sina.cn/sa/2012-11-07/detail-ikftssan6337398.d.html",
+      "published_date": "2012-11-07",
+      "event_date": "2012-10-16",
+      "original_publication_date_reported": null,
+      "publisher_attribution": "《经济》杂志，新浪转载",
+      "material_type": "interview_republication",
+      "accessed_on": "2026-12-02",
+      "access_scope": "已读署名发言与相邻问题；采访月日由正文给出，年份由2012年刊发语境确定。",
+      "novelty_assessment": "保留对底部点位被击穿、不同于过去整体低估、部分蓝筹已先上涨的连续回应。",
+      "overlap_with_existing_themes": [
+        "指数与优质资产分开",
+        "估值分化",
+        "国家资金作用"
+      ],
+      "limitations": [
+        "底部解释不能自动证明原预测正确。",
+        "记者导语中的预测成功叙事不作本人材料。"
+      ],
+      "aliases": [],
+      "review_status": "reference_summary_checked_once",
+      "reviewer": "本助手本轮单次网页及语义核对",
+      "audio_verified": false,
+      "independent_review": false,
+      "training_approved": false,
+      "user_score": null,
+      "source_claims_not_fact_checked": true,
+      "expression_fragment": {
+        "text": "钻石里也有沙石。",
+        "locator": "与998点、1664点比较的回答",
+        "origin": "short_exact_excerpt_of_published_text",
+        "audio_verified": false,
+        "note": "网页短句，非本助手新造名言；是否代表稳定风格仍需结合语境。",
+        "text_sha256": "4d83c1033147ad8322f70cf587b2667c6b5a789ea73cc6586494edd310130aa5"
+      },
+      "canonical_work_id": "N20261202_03",
+      "persistence": "included_in_revision_4"
+    },
+    {
+      "id": "N20261202_04",
+      "title": "李大霄：股票投资几个有趣的现象",
+      "url": "https://www.jiemian.com/article/1686001.html",
+      "published_date": "2017-11-01",
+      "event_date": null,
+      "original_publication_date_reported": null,
+      "publisher_attribution": "界面JMedia／功夫财经；正文署名李大霄",
+      "material_type": "signed_article_republication",
+      "accessed_on": "2026-12-02",
+      "access_scope": "正文六个自设问题及作者署名已读；2017-11-01是界面转载日，首发日未确认。",
+      "novelty_assessment": "补充成长与涨价的相对关系、跌幅与价值下降的区别，以及对熟悉优质资产集中配置的偏好。",
+      "overlap_with_existing_themes": [
+        "价格与价值分开",
+        "少交易有条件",
+        "逆向观察"
+      ],
+      "limitations": [
+        "文中的六个问题属于文章论证结构，不能伪造成真实访谈。",
+        "安全性强断言按作者观点保存，不当成收益保证或统一仓位规则。"
+      ],
+      "aliases": [],
+      "review_status": "reference_summary_checked_once",
+      "reviewer": "本助手本轮单次网页及语义核对",
+      "audio_verified": false,
+      "independent_review": false,
+      "training_approved": false,
+      "user_score": null,
+      "source_claims_not_fact_checked": true,
+      "expression_fragment": {
+        "text": "买一折股是聪明的投资决策吗？",
+        "locator": "文章第五个自设问题，非口头访谈",
+        "origin": "short_exact_excerpt_of_published_text",
+        "audio_verified": false,
+        "note": "网页短句，非本助手新造名言；是否代表稳定风格仍需结合语境。",
+        "text_sha256": "1d2fcf347b393e960d24e81403a474dd1d712718f62d9d6c305ccf5a38050b90"
+      },
+      "canonical_work_id": "N20261202_04",
+      "persistence": "included_in_revision_4"
+    },
+    {
+      "id": "N20261202_05",
+      "title": "拷问李大霄",
+      "url": "https://finance.ifeng.com/c/7hpVgJNBwKa",
+      "published_date": "2018-11-14",
+      "event_date": null,
+      "original_publication_date_reported": null,
+      "publisher_attribution": "德林社在凤凰网自媒体页面发布",
+      "material_type": "interview_text",
+      "accessed_on": "2026-12-02",
+      "access_scope": "已读二掌柜与李大霄的发言标签和各段问答；未核原视频或另行验证账号认证。",
+      "novelty_assessment": "补充被直接要求认错时如何转向蓝筹与上证50论证，以及解释鲜明表态责任的实际语言。",
+      "overlap_with_existing_themes": [
+        "蓝筹优先",
+        "低估与政策",
+        "社会责任与清晰表态"
+      ],
+      "limitations": [
+        "保留面对质疑的反驳，不把它改写成已承认整体点位错误。",
+        "道德化择股和当时满仓表达不升格为事实定律或今天仓位建议。"
+      ],
+      "aliases": [],
+      "review_status": "reference_summary_checked_once",
+      "reviewer": "本助手本轮单次网页及语义核对",
+      "audio_verified": false,
+      "independent_review": false,
+      "training_approved": false,
+      "user_score": null,
+      "source_claims_not_fact_checked": true,
+      "expression_fragment": {
+        "text": "有三点水的渔",
+        "locator": "如何对待指责段，解释教方法的文字双关",
+        "origin": "short_exact_excerpt_of_published_text",
+        "audio_verified": false,
+        "note": "网页短句，非本助手新造名言；是否代表稳定风格仍需结合语境。",
+        "text_sha256": "198c2f21bd11e9f146b952c70e2d51dbcafb3eb4dafa61e99ecb33180b626d2c"
+      },
+      "canonical_work_id": "N20261202_05",
+      "persistence": "included_in_revision_4"
+    },
+    {
+      "id": "N20261202_06",
+      "title": "李大霄：我只想做个有用的人",
+      "url": "https://finance.sina.com.cn/stock/stocktalk/2021-03-04/doc-ikftpnnz1971607.shtml",
+      "published_date": "2021-03-04",
+      "event_date": null,
+      "original_publication_date_reported": "2020-07-23",
+      "publisher_attribution": "她释／姜艳艳，新浪转载",
+      "material_type": "interview_republication",
+      "accessed_on": "2026-12-02",
+      "access_scope": "已读具名问答并排除作者赞誉段；网页注明原文发布于2020-07-23，采访日期未确认。",
+      "novelty_assessment": "补充本人解释为何明确给结论、承认非议影响情绪，以及反对为反对而反对的边界。",
+      "overlap_with_existing_themes": [
+        "帮助投资者的自我定位",
+        "独立判断",
+        "鲜明表达"
+      ],
+      "limitations": [
+        "采访者的赞美与宗教心理解释不归给本人。",
+        "不将2021转载日写成采访日，也不把主观坚持等同判断正确。"
+      ],
+      "aliases": [],
+      "review_status": "reference_summary_checked_once",
+      "reviewer": "本助手本轮单次网页及语义核对",
+      "audio_verified": false,
+      "independent_review": false,
+      "training_approved": false,
+      "user_score": null,
+      "source_claims_not_fact_checked": true,
+      "expression_fragment": {
+        "text": "我不喜欢浪费别人的时间。",
+        "locator": "问题二：为何明确表达观点",
+        "origin": "short_exact_excerpt_of_published_text",
+        "audio_verified": false,
+        "note": "网页短句，非本助手新造名言；是否代表稳定风格仍需结合语境。",
+        "text_sha256": "1f5a618a9b1b64527228c8061b105e2e942093bdddba6c8f10bad38e5d0b8b8c"
+      },
+      "canonical_work_id": "N20261202_06",
+      "persistence": "included_in_revision_4"
+    },
+    {
+      "id": "N20261202_07",
+      "title": "李大霄：高股息为代表的蓝筹股或是2026年投资主线之一",
+      "url": "https://m.sohu.com/a/971705005_121010226",
+      "published_date": "2026-01-02",
+      "event_date": null,
+      "original_publication_date_reported": null,
+      "publisher_attribution": "深圳商报账号／读创客户端记者钟国斌",
+      "material_type": "interview_report",
+      "accessed_on": "2026-12-02",
+      "access_scope": "已读完整可见报道；正文称采访于2025年收官之际，具体日期未给出。",
+      "novelty_assessment": "补充经历上涨后对起点更高、追高和杠杆的警惕，以及科技与高股息的不同定位。",
+      "overlap_with_existing_themes": [
+        "低位优质资产",
+        "高股息与制度改革",
+        "行情变化影响参与方式"
+      ],
+      "limitations": [
+        "记者汇总的年度行情数字未另外核验。",
+        "采用明确归于本人的展望段；不把报道整理成不存在的逐问逐答。"
+      ],
+      "aliases": [],
+      "review_status": "reference_summary_checked_once",
+      "reviewer": "本助手本轮单次网页及语义核对",
+      "audio_verified": false,
+      "independent_review": false,
+      "training_approved": false,
+      "user_score": null,
+      "source_claims_not_fact_checked": true,
+      "expression_fragment": {
+        "text": "高科技是先锋，高股息是大本营。",
+        "locator": "报道归于李大霄的板块展望段",
+        "origin": "short_exact_excerpt_of_published_text",
+        "audio_verified": false,
+        "note": "网页短句，非本助手新造名言；是否代表稳定风格仍需结合语境。",
+        "text_sha256": "521c633d20f032bf769da91fca9ff1c560897d447401dece00d1e8fd5bc77692"
+      },
+      "canonical_work_id": "N20261202_07",
+      "persistence": "included_in_revision_4"
+    }
+  ],
+  "article_claims": [
+    {
+      "id": "CLAIM_N20261202_04_01",
+      "source_id": "N20261202_04",
+      "topic": "成长与价格",
+      "summary": "主张比较成长与涨价是否匹配，反对单凭涨幅判断高估。",
+      "locator": "文章第四个自设问题",
+      "origin": "paraphrase",
+      "is_real_interview_qa": false,
+      "review_status": "reference_summary_checked_once",
+      "training_approved": false,
+      "user_score": null
+    },
+    {
+      "id": "CLAIM_N20261202_04_02",
+      "source_id": "N20261202_04",
+      "topic": "跌幅与价值",
+      "summary": "若内在价值下降更快，大幅下跌也可能仍不值得买。",
+      "locator": "文章第五个自设问题",
+      "origin": "paraphrase",
+      "is_real_interview_qa": false,
+      "review_status": "reference_summary_checked_once",
+      "training_approved": false,
+      "user_score": null
+    },
+    {
+      "id": "CLAIM_N20261202_04_03",
+      "source_id": "N20261202_04",
+      "topic": "资产集中",
+      "summary": "偏向熟悉的优质资产集中配置，比较对象是分散到不了解的资产。",
+      "locator": "文章第六个自设问题",
+      "origin": "paraphrase",
+      "is_real_interview_qa": false,
+      "review_status": "reference_summary_checked_once",
+      "training_approved": false,
+      "user_score": null
+    },
+    {
+      "id": "CLAIM_N20261202_07_01",
+      "source_id": "N20261202_07",
+      "topic": "科技与高股息",
+      "summary": "将科技和高股息赋予不同角色，同时关注国企改革及消费。",
+      "locator": "2026年板块展望段",
+      "origin": "paraphrase",
+      "is_real_interview_qa": false,
+      "review_status": "reference_summary_checked_once",
+      "training_approved": false,
+      "user_score": null
+    },
+    {
+      "id": "CLAIM_N20261202_07_02",
+      "source_id": "N20261202_07",
+      "topic": "上涨后的参与条件",
+      "summary": "认为更高市场起点增加挑战，珍惜低位优质持仓，同时提醒追高和杠杆。",
+      "locator": "展望挑战及文末提醒段",
+      "origin": "paraphrase",
+      "is_real_interview_qa": false,
+      "review_status": "reference_summary_checked_once",
+      "training_approved": false,
+      "user_score": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "QA_N20261202_01_02",
+      "parent_qa_id": "QA_N20261202_01_01",
+      "source_id": "N20261202_01",
+      "relation": "elaboration_followup",
+      "adjacent_in_source": true,
+      "context_note": null
+    },
+    {
+      "id": "QA_N20261202_03_02",
+      "parent_qa_id": "QA_N20261202_03_01",
+      "source_id": "N20261202_03",
+      "relation": "topic_continuation",
+      "adjacent_in_source": true,
+      "context_note": null
+    },
+    {
+      "id": "QA_N20261202_03_03",
+      "parent_qa_id": "QA_N20261202_03_01",
+      "source_id": "N20261202_03",
+      "relation": "comparison_followup",
+      "adjacent_in_source": false,
+      "context_note": "中间有一组全球估值问答；不得拼成紧邻对话。"
+    },
+    {
+      "id": "QA_N20261202_03_04",
+      "parent_qa_id": "QA_N20261202_03_03",
+      "source_id": "N20261202_03",
+      "relation": "elaboration_followup",
+      "adjacent_in_source": true,
+      "context_note": null
+    },
+    {
+      "id": "QA_N20261202_05_03",
+      "parent_qa_id": "QA_N20261202_05_02",
+      "source_id": "N20261202_05",
+      "relation": "challenge_followup",
+      "adjacent_in_source": true,
+      "context_note": null
+    },
+    {
+      "id": "QA_N20261202_06_02",
+      "parent_qa_id": "QA_N20261202_06_01",
+      "source_id": "N20261202_06",
+      "relation": "confirmation_followup",
+      "adjacent_in_source": true,
+      "context_note": null
+    }
+  ],
+  "analyst_notes": [
+    {
+      "topic": "成长与价格",
+      "sources": [
+        "N20261202_02",
+        "N20261202_04"
+      ],
+      "book_sections": [
+        "1.9",
+        "2.4",
+        "4.11"
+      ],
+      "finding": "新增的是本人具体回应和论证情境；质量、成长、价格分开已在书本框架中，不重建一张同义原则卡。",
+      "status": "analyst_annotation"
+    },
+    {
+      "topic": "鲜明表达与情绪",
+      "sources": [
+        "N20261202_05",
+        "N20261202_06"
+      ],
+      "book_sections": [
+        "3.3"
+      ],
+      "finding": "补充本人对清晰结论的自我解释和情绪承认；主持人赞誉全部排除。",
+      "status": "analyst_annotation"
+    },
+    {
+      "topic": "认错与反驳",
+      "sources": [
+        "N20261202_03",
+        "N20261202_05"
+      ],
+      "book_sections": [
+        "1.9"
+      ],
+      "finding": "实际回应中有用蓝筹范围维护判断的做法；与书中认错主张并存，不补造一套完备纠错算法。",
+      "status": "tension_retained"
+    },
+    {
+      "topic": "集中配置边界",
+      "sources": [
+        "N20261202_04"
+      ],
+      "book_sections": [],
+      "finding": "是新增的具体表述；尚需更多本人材料和书本定位，不直接升级为所有人的仓位规则。",
+      "status": "pending_crosscheck"
+    },
+    {
+      "topic": "时点条件",
+      "sources": [
+        "N20261202_07"
+      ],
+      "book_sections": [
+        "2.4"
+      ],
+      "finding": "记录2025年末的展望和警惕；不能拿作2026-12-02的即时市场结论。",
+      "status": "historical_context_only"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "snapshot_date": "2026-12-01",
+  "snapshot_date": "2026-12-02",
   "book_source": {
     "id": "BOOK01",
     "kind": "book",
@@ -14,14 +14,20 @@
     "note": "按用户指定作为本项目标准底本。旧记录中的来源状态只作历史快照，不覆盖此口径。PDF未修改。",
     "local_filename": "李大霄投资战略_第三版内容_错字校正版.pdf"
   },
-  "source_database_sha256": "00e3e29cb7d9d3c533f93c1dcb693c5956fa64850dcd166155d7897615ab2f30",
+  "source_database_sha256": "faa370a4cfface2549fbc8396914edde5db3086bdb18d19493b50c2c4e6729dd",
   "book_body_pages": 90,
-  "interview_summaries": 39,
-  "source_database_modified": false,
+  "interview_summaries": 59,
+  "source_database_modified": true,
   "book_priority": true,
   "interviews_are_semantic_summaries": true,
   "scope": "本项目指定标准底本的正文快照；未声称核验出版真实性、全部OCR、图表或所有历史事实。",
   "training_performed_by_skill_build": false,
   "portability": "正常使用只需目录内相对资源，不依赖source local_path；图表或可疑OCR需原PDF。",
-  "packaging_note": "GitHub发布包移除本机绝对路径；来源正文、人物规则和检索脚本保留。"
+  "packaging_note": "公开包保留出处、摘要与网页短句的区别，移除本机路径；本次扩充资料与检索，不进行训练。",
+  "previous_source_database_sha256": "00e3e29cb7d9d3c533f93c1dcb693c5956fa64850dcd166155d7897615ab2f30",
+  "self_source_works": 7,
+  "article_claims": 5,
+  "short_published_fragments": 7,
+  "supplemental_batch": "SELF_SOURCE_20261202_01",
+  "source_review": "one_assistant_web_and_semantic_review_not_audio_or_independent_review"
 }
