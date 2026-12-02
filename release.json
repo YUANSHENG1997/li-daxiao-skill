@@ -1,23 +1,43 @@
 {
   "skill": "li-daxiao-thinking",
   "version": "0.1",
-  "revision": 3,
-  "prepared_at": "2026-12-02T00:37:27.418085+08:00",
+  "revision": 4,
+  "prepared_at": "2026-12-02T15:20:42.561891+08:00",
   "intended_repository": "YUANSHENG1997/li-daxiao-skill",
   "intended_visibility": "public",
   "visibility_note": "按仓库维护者确认的公开分发授权，准备完整公开版本；实际可见性以GitHub仓库为准。",
   "original_qualification_id": "PERSONA_SKILL_V01_20261201",
-  "core_behavior_unchanged": true,
+  "core_behavior_unchanged": false,
   "packaging_changes": [
-    "移除provenance中的本机绝对路径",
-    "添加README、gitignore与发布信息",
-    "按用户要求将展示名称调整为李大霄skill；保留技术调用ID"
+    "扩充本人来源与问答检索；保留文章、摘要、网页短句及历史日期的区别",
+    "书本为主的顺序保留；不含本机数据库、模型权重或私人路径"
   ],
   "local_training_performed_for_upload": false,
   "book_pages": 90,
   "indexed_sections": 106,
-  "interview_semantic_summaries": 39,
+  "interview_semantic_summaries": 59,
   "display_name": "李大霄skill",
   "publication_status": "ready_for_publication",
-  "distribution_authorization_basis": "maintainer_confirmation"
+  "distribution_authorization_basis": "maintainer_confirmation",
+  "updated_on": "2026-12-02",
+  "primary_book_policy_unchanged": true,
+  "previous_public_commit": "5ccdf97b7ad42c9c69e02d516e45c64a58c177f3",
+  "source_update": {
+    "new_works": 7,
+    "new_qa_summaries": 20,
+    "article_claims": 5,
+    "published_short_fragments": 7,
+    "relation_edges": 6
+  },
+  "validation": {
+    "status": "targeted_checks_passed",
+    "functional_checks_passed": 23,
+    "functional_checks_total": 23,
+    "official_format_validator_passed": true,
+    "targeted_scenario_drafts": 6,
+    "scenario_review": "same_assistant_self_review_not_independent_runs",
+    "previous_revision_qualification_only": "PERSONA_SKILL_V01_20261201",
+    "independent_persona_blind_test": false,
+    "training_performed": false
+  }
 }
